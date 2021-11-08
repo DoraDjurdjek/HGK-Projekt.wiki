@@ -48,7 +48,7 @@ Aplikacija Agent Tracker za svoj rad koristi vanjsku bazu podataka na koju se po
 # 1. Prijava u sustav
 Početni zaslon prijave nudi korisniku opciju prijave u aplikaciju ukoliko unese ispravno korisničko ime i pripadajuću lozinku.
 ## Wireframe
-<a href="https://ibb.co/bXqN4HJ"><img src="https://i.ibb.co/zZjP38J/image-2021-09-13-204746.png" alt="image-2021-09-13-204746" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7KFrwhp/Prijava.jpg" alt="Prijava" border="0"></a>
 <br>
 ## Dijagram aktivnosti
 <a href="https://ibb.co/mc7xrRx"><img src="https://i.ibb.co/rwJWKQW/Login.jpg" alt="Login" border="0"></a>
