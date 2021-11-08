@@ -88,7 +88,7 @@ Pritiskom na tipku Polaganje ispita otvara se nova forma u kojoj je moguće popu
 # 6. Unos poslovnog subjekta
 Odabirom Unosa poslovnog subjekta u Glavnom izborniku, otvara se obrazac za ispunjavanje podataka o poslovnom subjektu.
 ## Wireframe
-<a href="https://ibb.co/gTYKz0Q"><img src="https://i.ibb.co/7Whm23B/image-2021-09-13-204903.png" alt="image-2021-09-13-204903" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/VHJ37bh/Unos-poslovnog-subjekta.jpg" alt="Unos-poslovnog-subjekta" border="0"></a>
 <br>
 ## Dijagram aktivnosti
 <a href="https://ibb.co/3MSTTxL"><img src="https://i.ibb.co/rc5QQB1/Unos-poslovnog-subjekta.jpg" alt="Unos-poslovnog-subjekta" border="0"></a>
