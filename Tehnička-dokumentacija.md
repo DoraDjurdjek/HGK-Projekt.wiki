@@ -112,7 +112,7 @@ Odabirom Dodijeli agenta poslovnom subjektu u Glavnom izborniku, otvara se obraz
 # 9. Deaktivacija ugovora
 Odabrani ugovor iz prošle forme moguće je deaktivirati. Pritiskom na tipku Deaktiviraj ugovor otvara se forma Deaktivacija ugovora. Ova forma nudi popis svih ugovora koje je moguće filtrirati radi lakšeg pretraživanja. Nakon što zaposlenik ili administrator pronađe traženi ugovor i označi ga, potrebno je odabrati datum i stisnuti na tipku Deaktiviraj.
 ## Wireframe
-<a href="https://ibb.co/1JNyVjx"><img src="https://i.ibb.co/n8yd2tS/image-2021-09-13-205032.png" alt="image-2021-09-13-205032" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/HV39v8L/Deaktivacija-ugovora.jpg" alt="Deaktivacija-ugovora" border="0"></a>
 <br>
 ## Dijagram aktivnosti
 <a href="https://ibb.co/bzB3FdX"><img src="https://i.ibb.co/r46t3yH/Deaktiviraj-ugovor.jpg" alt="Deaktiviraj-ugovor" border="0"></a>
