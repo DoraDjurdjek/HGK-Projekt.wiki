@@ -104,7 +104,7 @@ Odabirom na tipku Izmijeni u prošloj formi otvara se novi obrazac u kojem je mo
 # 8. Dodijeli agenta poslovnom subjektu
 Odabirom Dodijeli agenta poslovnom subjektu u Glavnom izborniku, otvara se obrazac u kojem je moguće odabrati agenta i poslovni subjekt iz padajućih lista i pritisnuti tipku Dodaj. Pritiskom na Dodaj, dodaje se novi ugovor u tablici niže.
 ## Wireframe
-<a href="https://ibb.co/xDSRrqm"><img src="https://i.ibb.co/ZV6kbzH/image-2021-09-13-204954.png" alt="image-2021-09-13-204954" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/JBgXG2y/Dodijeli-agenta-poslovnom-subjektu.jpg" alt="Dodijeli-agenta-poslovnom-subjektu" border="0"></a>
 <br>
 ## Dijagram aktivnosti
 <a href="https://ibb.co/564r9sQ"><img src="https://i.ibb.co/37dpsSx/Dodijeli-agenta-poslovnom-subjektu.jpg" alt="Dodijeli-agenta-poslovnom-subjektu" border="0"></a>
