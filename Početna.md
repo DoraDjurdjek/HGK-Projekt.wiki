@@ -1,0 +1,5 @@
+Aplikacija "Agent Tracker" je aplikacija koju će koristiti zaposlenici Hrvatske gospodarske komore. Aplikacija služi kako bi ubrzala i automatizirala poslovni proces zapošljavanja agenata kod poslovnih subjekata te osigurala preglednost podataka.
+
+Administrator sustava će imati pravo dodavanja novih zaposlenika koji će imati mogućnost dodavanja novih agenata i poslovnih subjekata u sustav, a moći će i zapošljavati agente kod poslovnih subjekata. Također uz navedene funkcionalnosti, zaposlenici će imati pristup statistikama kao što su broj agenata po županiji te broj agenata s određenom stručnom spremom.
+
+Administrator sustava će također imati pristup istim funkcionalnostima kojima pristupaju i zaposlenici, ali će osim njih imati pravo unosa, uređivanja i brisanja naselja, županija, stručnih sprema i vrsta poslovnih subjekata.
